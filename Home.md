@@ -43,7 +43,24 @@ Characters can choose to distribute **6** points into the skills of their choice
 
 ### Rolls
 
-A roll check for a task/action consists of rolling a **D20** dice, adding or subtracting modifiers and then comparing it to the required Difficulty Check.  The harder the tasks/action the higher the DC will be.
+A roll check for a task/action consists of rolling a **D20** dice, adding or subtracting modifiers and then comparing it to the required Difficulty Class (DC) check.  The harder the tasks/action the higher the DC will be.
+
+> Very easy (0)    	Notice something large in plain sight 
+
+> Easy (5)	        Climb a knotted rope 
+
+> Average (10)	        Hear an approaching guard 
+
+> Tough (15)	        Rig a wagon wheel to fall off 
+
+> Challenging (20)	Swim in stormy water 
+
+> Formidable (25)	Open an average lock 
+
+> Heroic (30)	        Leap across a 30-foot chasm 
+
+> Nearly impossible (40) Track a squad of orcs across hard ground after 24 hours of rainfall 
+
 
 ### Combat
 
