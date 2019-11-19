@@ -70,7 +70,11 @@ Attempting to attack involves rolling a **D20**, adding or subtracting modifiers
 
 `Damage`
 
-Damage is based on the weapon's damage, adding or subtracting modifiers (eg. STR).
+Damage is based on the weapon's damage, adding or subtracting modifiers (eg. STR).  If a player reaches 0 or negative hit points they are unconscious. 
+
+Unconscious players can be revived, however will suffer a -1 Penalty on all rolls until rested. (the penalty is cumulative for each time they get knocked unconscious).
+
+
 
 `Combination/Technique`
 
