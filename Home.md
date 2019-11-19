@@ -74,7 +74,9 @@ Damage is based on the weapon's damage, adding or subtracting modifiers (eg. STR
 
 `Combination/Technique`
 
-A character might also choose to try to do a skilled attack (requires a successful attack roll as a prerequisite), which will do increased damage.  This is a **D20** roll, adding or subtracting modifiers (eg. MIND), and then comparing to required Difficulty Check.  
+A character might also choose to try to do a skilled attack (requires a successful attack roll as a prerequisite), which will do increased damage.  This is a **D20** roll, adding or subtracting modifiers (eg. MIND), and then comparing to required Difficulty Class check.  
+
+ Base DC Check
 
 * DC 14 Normal Damage
 * DC 18 2x Damage
@@ -84,6 +86,21 @@ A character might also choose to try to do a skilled attack (requires a successf
 `Damage Reduction`
 
 Certain armor might provide damage reduction, and this will reduce damage taken.
+
+`Defense`
+
+* Dodging
+
+You may attempt to roll a DEX based check in order to dodge an incoming attack against the required DC.
+
+Modifiers such as bulky armour, large/small characters, weapon type and so on can also be applied accordingly to influence the DC.
+
+* Blocking
+
+You may attempt to roll a DEX based check in order to block an incoming attack against the required DC. You will also have to roll a STR based check in order to see if the attack can break through the block.
+
+Modifiers such as shield, weapon type, speed of opponent can also be applied accordingly to influence the DC.
+
 
 
 
