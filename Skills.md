@@ -65,3 +65,10 @@ Trapping
 Weaponsmithing
 Weapon Skills (Choose a Specific Weapon)
 Wilderness Survival
+
+
+Jumping
+Lifting
+Throwing
+Accounting
+Diplomacy
