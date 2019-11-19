@@ -1,5 +1,7 @@
 Acrobatics 
+
 Acting  
+
 Animal Husbandry
 Archaeology
 Architecture
