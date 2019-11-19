@@ -1,0 +1,79 @@
+A hopefully rules lite RPG that we can use for our games.
+
+### Character Creation:
+
+There are three attributes for the character
+
+* Strength
+* Dexterity
+* Mind
+
+`Strength`
+
+Strength determines the characters ability to perform strength or endurance based tasks. They are directly linked to strength-related damage and Health.
+
+`Dexterity`
+
+Dexterity determines the characters ability to perform dexterity or speed based tasks.  They are directly linked to attack rolls.
+
+`Mind`
+
+Mind determines the characters ability to perform mental or intuition based tasks.  They are directly linked to combo-related attacks.
+
+_Note as yet I haven't decided how magic will play a part in this world, but Mind will be used in some way for this_
+
+A player can choose to distribute **6** points between the attributes. These will added to checks (eg. if you put 6 in STR you will get +6 modifier to that roll)
+
+`Health`
+
+Health Points will be calculated at 15+ 2xSTR.
+
+
+
+### Traits
+
+Characters can choose up to three positive traits, however for each positive trait they will have to choose a negative trait.
+
+_also need to figure this out, thought might give a bit more customisation to a character_
+
+### Skills
+
+Characters can choose to distribute **6** points into the skills of their choice, up to a maximum of **3** points in a single skill.
+
+
+### Rolls
+
+A roll check for a task/action consists of rolling a **D20** dice, adding or subtracting modifiers and then comparing it to the required Difficulty Check.  The harder the tasks/action the higher the DC will be.
+
+### Combat
+
+`Attacking`
+
+Attempting to attack involves rolling a **D20**, adding or subtracting modifiers (eg. DEX) , and then comparing it to the required Difficulty Check.  
+
+`Damage`
+
+Damage is based on the weapon's damage, adding or subtracting modifiers (eg. STR).
+
+`Combination/Technique`
+
+A character might also choose to try to do a skilled attack (requires a successful attack roll as a prerequisite), which will do increased damage.  This is a **D20** roll, adding or subtracting modifiers (eg. MIND), and then comparing to required Difficulty Check.  
+
+* DC 14 Normal Damage
+* DC 18 2x Damage
+* DC 22 3x Damage
+
+
+`Damage Reduction`
+
+Certain armor might provide damage reduction, and this will reduce damage taken.
+
+
+
+### Playing the Game
+
+As the GM offers you choices, you may choose any response that is compatible with your character.  The nature of the task/action will determine the modifier(s) being used. Eg: Playing Tug-of-War will use the STR modifier, but trying to thread a needle will require DEX.  The GM might also decide to combine modifiers eg. Picking a lock might use both the DEX and MIND modifiers. 
+
+
+
+
